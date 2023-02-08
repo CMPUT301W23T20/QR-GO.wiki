@@ -2,7 +2,7 @@ Attendance
 - [ ] Momo
 - [ ] Ethan
 - [ ] Vanessa
-- [ ] Mohammed
+- [ ] Mohamed
 - [ ] Rex
 - [ ] Chris
 
