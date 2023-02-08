@@ -1,4 +1,4 @@
-### **Members:**
+### Members:
 
 * Momo Al-Bachachi - momo3404
 * Ethan Trac - tracualberta
@@ -6,3 +6,5 @@
 * Chris Xu - chris5ualberta
 * Mohamed Younis - u-nis
 * Rex Zheng - yongxin12
+
+### Project Part 2 Deliverables
