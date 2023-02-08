@@ -9,7 +9,7 @@ Attendance
 - [x] Chris
 
 Takeaways\
-Project division
+Project division\
 CRC - Mohamed, Ethan, Vanessa\
 UI - Momo, Rex, Chris\
 Backlog - Vanessa, Chris (They will assist with other tasks after they're done Backlog) \
