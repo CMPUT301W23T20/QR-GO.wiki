@@ -1,3 +1,5 @@
+### Meeting 1 - Feb. 8, 2023
+
 Attendance
 - [x] Momo
 - [x] Ethan
