@@ -2,12 +2,12 @@
 
 ### Members:
 
-* Momo Al-Bachachi - momo3404
-* Ethan Trac - tracualberta
-* Vanessa Huang - vanessahuang13
-* Chris Xu - chris5ualberta
-* Mohamed Younis - u-nis
-* Rex Zheng - yongxin12
+* Momo Al-Bachachi - [momo3404](https://github.com/momo3404)
+* Ethan Trac - [tracualberta](https://github.com/tracualberta)
+* Vanessa Huang - [vanessahuang13](https://github.com/vanessahuang13)
+* Chris Xu - [chris5ualberta](https://github.com/chris5ualberta)
+* Mohamed Younis - [u-nis](https://github.com/u-nis)
+* Rex Zheng - [yongxin12](https://github.com/yongxin12)
 
 ### Project Part 2 Deliverables
 * [Product Backlog](https://github.com/orgs/CMPUT301W23T20/projects/1)
