@@ -23,9 +23,9 @@
 
 ## Takeaways
 ### Project division
-* CRC - Mohamed, Ethan, Vanessa\
-* UI - Momo, Rex, Chris\
-* Backlog - Vanessa, Chris (They will assist with other tasks after they're done Backlog) 
+* CRC - Mohamed, Ethan, Vanessa
+* UI - Momo, Rex, Chris
+* Backlog - Vanessa, Chris (They will assist with other tasks after they're done Backlog)
 
 ### Classes
 * Discussed what classes the project would need.
