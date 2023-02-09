@@ -1,4 +1,4 @@
-# Part 2:
+# Part 2
 ## Product Backlog
 * Vanessa Huang
 * Chris Xu
