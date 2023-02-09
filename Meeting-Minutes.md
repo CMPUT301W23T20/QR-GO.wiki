@@ -1,6 +1,6 @@
-### Meeting 1 - Feb. 2, 2023
+# Meeting 1 - Feb. 2, 2023
 
-Attendance
+## Attendance
 - [x] Momo
 - [x] Ethan
 - [x] Vanessa
@@ -8,12 +8,12 @@ Attendance
 - [x] Rex
 - [x] Chris
 
-Takeaways\
-First meeting with Ty
+## Takeaways
+* First meeting with Ty
 
-### Meeting 2 - Feb. 8, 2023
+# Meeting 2 - Feb. 8, 2023
 
-Attendance
+## Attendance
 - [x] Momo
 - [x] Ethan
 - [x] Vanessa
@@ -21,13 +21,13 @@ Attendance
 - [x] Rex
 - [x] Chris
 
-Takeaways\
-Project division\
-CRC - Mohamed, Ethan, Vanessa\
-UI - Momo, Rex, Chris\
-Backlog - Vanessa, Chris (They will assist with other tasks after they're done Backlog) 
+## Takeaways
+### Project division
+* CRC - Mohamed, Ethan, Vanessa\
+* UI - Momo, Rex, Chris\
+* Backlog - Vanessa, Chris (They will assist with other tasks after they're done Backlog) 
 
-Classes\
-Discussed what classes the project would need.
+### Classes
+* Discussed what classes the project would need.
 
 
