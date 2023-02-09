@@ -1,2 +1,1 @@
-![Project 2 UI (2)](https://user-images.githubusercontent.com/85097704/217751250-ab49c6c9-3087-4865-ab3f-9c7899356981.png)
-
+![Project 2 UI (3)](https://user-images.githubusercontent.com/85097704/217953662-580c8d9d-eb63-49d1-ab4b-127f0ae48b69.png)
