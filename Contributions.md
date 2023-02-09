@@ -1,12 +1,12 @@
 # Project Part 2:
-### Product Backlog
+## Product Backlog
 * temp
 * temp
 
-### User Interface Mockups and Storyboard Sequences
+## User Interface Mockups and Storyboard Sequences
 * temp
 * temp
 
-### Object-Oriented Analysis
+## Object-Oriented Analysis
 * Ethan Trac
 * Mohamed Younis
