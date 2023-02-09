@@ -1,6 +1,6 @@
 # Welcome to the QR-GO wiki!
 
-## Members:
+## Members
 
 * Momo Al-Bachachi - [momo3404](https://github.com/momo3404)
 * Ethan Trac - [tracualberta](https://github.com/tracualberta)
