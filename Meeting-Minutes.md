@@ -1,4 +1,17 @@
-### Meeting 1 - Feb. 8, 2023
+### Meeting 1 - Feb. 2, 2023
+
+Attendance
+- [x] Momo
+- [x] Ethan
+- [x] Vanessa
+- [x] Mohamed
+- [x] Rex
+- [x] Chris
+
+Takeaways\
+First meeting with Ty
+
+### Meeting 2 - Feb. 8, 2023
 
 Attendance
 - [x] Momo
