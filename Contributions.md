@@ -1,11 +1,11 @@
-# Project Part 2:
+# Part 2:
 ## Product Backlog
-* temp
-* temp
+* Vanessa Huang
+* Chris Xu
 
 ## User Interface Mockups and Storyboard Sequences
-* temp
-* temp
+* Momo Al-Bachachi
+* Rex Zheng
 
 ## Object-Oriented Analysis
 * Ethan Trac
