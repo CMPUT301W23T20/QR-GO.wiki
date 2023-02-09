@@ -1,4 +1,6 @@
-# Player
+
+# Actor
+### Player
 | Responsibilites                | Collaborators |
 | ------------------------------ | ------------- |
 | Scan QR Codes with camera      | Camera        |
@@ -6,18 +8,18 @@
 | Gets Rank from leaderboard     | Score         |
 | Handles an array of QR objects | QR            |
 
-# Owner
+### Owner
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-
-# Camera
+---
+### Camera
 | Responsibilities              | Collaborators |
 | ----------------------------- | ------------- |
 | Sends QR contents to QR Class | QR            |
 | Takes picture of QR code      | Player        |
 | Records geolocation           |               |
 
-# QR
+### QR
 | Responsibilities                                    | Collaborators |
 | --------------------------------------------------- | ------------- |
 | Generates a score from a QR's content and stores it | Player        |
@@ -26,14 +28,14 @@
 | Gets geolocation from Camera                        |               |
 | Holds *Player* that discovered it                   |               |
 
-# Leaderboard
+### Leaderboard
 | Responsibilities                     | Collaborators |
 | ------------------------------------ | ------------- |
 | Generate player rank based on points | Player        | 
 | Sort based on points                 |               |
 | Display rankings                     |               |
 
-# Map
+### Map
 | Responsibilities               | Collaborators |
 | ------------------------------ | ------------- |
 | Display QR code geographically | QR            |
