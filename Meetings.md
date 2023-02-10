@@ -41,5 +41,9 @@
 - [x] Chris
 
 ## Takeaways
-
+### Scrum Master
+* Manage Meeting
+* Itinerary of Meeting
+### Project Manager
+* Make sure everything is going smooth with the project in terms of tasks
 
