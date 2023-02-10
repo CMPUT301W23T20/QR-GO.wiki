@@ -30,4 +30,16 @@
 ### Classes
 * Discussed what classes the project would need.
 
+# Meeting 3 - Feb. 9, 2023
+
+## Attendance
+- [x] Momo
+- [x] Ethan
+- [x] Vanessa
+- [x] Mohamed
+- [x] Rex
+- [x] Chris
+
+## Takeaways
+
 
