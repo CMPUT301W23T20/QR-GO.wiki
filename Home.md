@@ -1,4 +1,4 @@
-Welcome to the QR-GO wiki!
+Welcome to QR-GO!
 
 # Members
 
