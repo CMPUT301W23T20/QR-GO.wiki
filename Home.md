@@ -12,6 +12,6 @@ Welcome to QR-GO!
 # Deliverables
 ## Part 2
 * [Product Backlog](https://github.com/orgs/CMPUT301W23T20/projects/1)
-* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T20/QR-GO/wiki/User-Interface-Mockups)
+* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T20/QR-GO/wiki/User-Interface-Mockups-and-Storyboard)
 * [Object Oriented Analysis](https://github.com/CMPUT301W23T20/QR-GO/wiki/Object-Oriented-Analysis)
 * [Contributions](https://github.com/CMPUT301W23T20/QR-GO/wiki/Contributions)
