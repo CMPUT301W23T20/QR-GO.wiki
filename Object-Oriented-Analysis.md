@@ -28,7 +28,7 @@
 | Gets geolocation from Camera                        |               |
 | Holds *Player* that discovered it                   |               |
 
-# Comment
+# QRComment
 | Responsibilities                                    | Collaborators |
 | --------------------------------------------------- | ------------- |
 | Holds the comment contents | Player                 | Player
