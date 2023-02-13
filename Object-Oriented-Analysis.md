@@ -24,9 +24,16 @@
 | --------------------------------------------------- | ------------- |
 | Generates a score from a QR's content and stores it | Player        |
 | Generate avatar(name and picture)                   | Camera        |
-| Holds comments                                      |               |
+| Holds comments                                      | Comment       |
 | Gets geolocation from Camera                        |               |
 | Holds *Player* that discovered it                   |               |
+
+# Comment
+| Responsibilities                                    | Collaborators |
+| --------------------------------------------------- | ------------- |
+| Holds the comment contents | Player                 | Player
+| Holds the commenter (who commented)                 | QR            |
+| Holds comments                                      |               |
 
 # Leaderboard
 | Responsibilities                     | Collaborators |
