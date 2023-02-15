@@ -58,10 +58,10 @@
 - [x] Chris
 
 ## Takeaways
-Ethan and Mohamed will take on Player and QR features.
-Momo and Rex will take Searching and Scoring features.
-Vanessa will take on Location and camera features.
-Chris will take on player profile features.
+* Ethan and Mohamed will take on Player and QR features.
+* Momo and Rex will take Searching and Scoring features.
+* Vanessa will take on Location and camera features.
+* Chris will take on player profile features.
 
-Everyone should make branches in format of (what they're working)-name (i.e. Leaderboard-Momo)
+* Everyone should make branches in format of (what they're working)-name (i.e. Leaderboard-Momo)
 
