@@ -46,4 +46,4 @@
 | Responsibilities               | Collaborators |
 | ------------------------------ | ------------- |
 | Display QR code geographically | QR            |
-| holds list of all QR codes     |               |
+| holds list of all QR codes     | Camera        |
