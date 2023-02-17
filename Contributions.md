@@ -10,3 +10,11 @@
 ## Object-Oriented Analysis
 * Ethan Trac
 * Mohamed Younis
+
+# Part 3
+## Actor (Player, Owner)
+* Ethan Trac
+* Mohamed Younis
+## QR
+* Ethan Trac
+* Mohamed Younis
