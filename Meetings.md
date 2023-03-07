@@ -92,7 +92,7 @@
 - [x] Vanessa
 - [x] Mohamed
 - [x] Rex
-[ ] Chris
+* [ ] Chris
 
 ## Agenda
 * Review everyone's progress on their user stories
