@@ -101,8 +101,8 @@
 
 ## Takeaways
 * Make your View(Classname)Fragment classes so that Rex can combine
-* format xml files as (Classname)_fragment.xml
-* Will merge to main on Wednesday and hopefully have a working demo by then
+* Format xml files as (Classname)_fragment.xml
+* Will merge to main on Wednesday and aim to have a working demo by then
 
 
 
