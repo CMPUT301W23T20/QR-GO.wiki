@@ -84,4 +84,23 @@
 * We will have a meeting after Sunday on Monday/Tuesday to try and combine our work together and have some sort of working demo before Thursday to present to Ty.
 * After the demo and codebase is mostly done, we will work on UML, testing, and UI mockup/storyboard updates.
 
+# Meeting 6 - Mar. 6, 2023
+
+## Attendance
+- [x] Momo
+- [] Ethan
+- [] Vanessa
+- [] Mohamed
+- [] Rex
+- [] Chris
+
+## Agenda
+* Review everyone's progress on their user stories
+* Discuss how to combine all our programs into a usable demo app
+* Discuss UI fragments/activities
+* Assign roles for demo, UML, testing, UI updates
+
+
+
+
 
