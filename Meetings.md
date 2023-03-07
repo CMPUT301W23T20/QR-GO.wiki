@@ -88,17 +88,22 @@
 
 ## Attendance
 - [x] Momo
-- [] Ethan
-- [] Vanessa
-- [] Mohamed
-- [] Rex
+- [x] Ethan
+- [x] Vanessa
+- [x] Mohamed
+- [x] Rex
 - [] Chris
 
 ## Agenda
 * Review everyone's progress on their user stories
 * Discuss how to combine all our programs into a usable demo app
 * Discuss UI fragments/activities
-* Assign roles for demo, UML, testing, UI updates
+
+## Takeaways
+* Make your View(Classname)Fragment classes so that Rex can combine
+* format xml files as (Classname)_fragment.xml
+* Will merge to main on Wednesday and hopefully have a working demo by then
+
 
 
 
