@@ -69,7 +69,7 @@
 
 ## Attendance
 - [x] Momo
-- [] Ethan
+- [ ] Ethan
 - [x] Vanessa
 - [x] Mohamed
 - [x] Rex
