@@ -23,4 +23,4 @@ Welcome to QR-GO!
 * [Test Cases]
 * [Product Backlog]
 * [User Interface Mockups and Storyboard Sequences]
-* [Contributions]
+* [Contributions](https://github.com/CMPUT301W23T20/QR-GO/wiki/Contributions)
