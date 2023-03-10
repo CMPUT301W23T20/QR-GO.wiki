@@ -21,6 +21,6 @@ Welcome to QR-GO!
 * [JavaDoc]
 * [Entity Classes]
 * [Test Cases]
-* [Product Backlog]
+* [Product Backlog](https://github.com/orgs/CMPUT301W23T20/projects/1)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T20/QR-GO/wiki/User-Interface-Mockups-and-Storyboard)
 * [Contributions](https://github.com/CMPUT301W23T20/QR-GO/wiki/Contributions)
