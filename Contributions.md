@@ -1,20 +1,32 @@
 # Part 2
-## Product Backlog
-* Vanessa Huang
-* Chris Xu
-
-## User Interface Mockups and Storyboard Sequences
-* Momo Al-Bachachi
-* Rex Zheng
-
-## Object-Oriented Analysis
-* Ethan Trac
-* Mohamed Younis
+### Vanessa Huang
+* Product Backlog
+### Chris Xu
+* Product Backlog
+### Momo Al-Bachachi
+* User Interface Mockups and Storyboard Sequences
+### Rex Zheng
+* User Interface Mockups and Storyboard Sequences
+### Ethan Trac
+* Object-Oriented Analysis
+### Mohamed Younis
+* Object-Oriented Analysis
 
 # Part 3
-## Actor (Player, Owner)
-* Ethan Trac
-* Mohamed Younis
-## QR, QRComment
-* Ethan Trac
-* Mohamed Younis
+### Vanessa Huang
+* 
+### Chris Xu
+* 
+### Momo Al-Bachachi
+* 
+### Rex Zheng
+* 
+### Ethan Trac
+* Connect Firestore database to app
+* Create Actor classes (Player, Owner)
+* Profile UI
+* Test cases for Player and Profile UI
+* Update UML
+* Update CRC
+### Mohamed Younis
+* 
