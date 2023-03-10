@@ -15,3 +15,12 @@ Welcome to QR-GO!
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T20/QR-GO/wiki/User-Interface-Mockups-and-Storyboard)
 * [Object Oriented Analysis](https://github.com/CMPUT301W23T20/QR-GO/wiki/Object-Oriented-Analysis)
 * [Contributions](https://github.com/CMPUT301W23T20/QR-GO/wiki/Contributions)
+## Part 3
+* [UML]
+* [CRC Cards]
+* [JavaDoc]
+* [Entity Classes]
+* [Test Cases]
+* [Product Backlog]
+* [User Interface Mockups and Storyboard Sequences]
+* [Contributions]
