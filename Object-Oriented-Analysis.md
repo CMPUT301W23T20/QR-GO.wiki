@@ -37,10 +37,10 @@
 | Display rankings                     |               |
 
 # Map
-| Responsibilities               | Collaborators |
-| ------------------------------ | ------------- |
-| Display QR code geographically | QR            |
-| holds list of all QR codes     | Camera        |
+| Responsibilities                      | Collaborators |
+| --------------------------------------| ------------- |
+| Display QR codes found geographically | QR            |
+
 
 # Profile
 ## PlayerProfileViewActivity
