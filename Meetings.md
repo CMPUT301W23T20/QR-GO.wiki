@@ -104,6 +104,23 @@
 * Format xml files as (Classname)_fragment.xml
 * Will merge to main on Wednesday and aim to have a working demo by then
 
+# Meeting 7 - Mar. 9, 2023
+
+## Attendance
+- [x] Momo
+- [x] Ethan
+- [x] Vanessa
+- [x] Mohamed
+- [x] Rex
+- [x] Chris
+
+## Takeaways
+* Need to change some parts of the project to activities so as to not overload fragments.
+* Everyone will write tests, Javadocs, and CRC cards for their parts of the project.
+* Need to get around 11 user stories done for halfway checkpoint.
+* Ethan and Mohamed will work on UML.
+* Momo will work on UI updates and adding Sprint documentation to meeting minutes.
+
 
 
 
