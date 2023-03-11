@@ -37,10 +37,22 @@
 | Display rankings                     |               |
 
 # Map
+| Responsibilities                                         | Collaborators |
+| ---------------------------------------------------------| ------------- |
+| Display QR codes found geographically across all players | QR            |
+|                                                          | Player        |
+
+# Scanner
 | Responsibilities                      | Collaborators |
 | --------------------------------------| ------------- |
-| Display QR codes found geographically | QR            |
+| Scans the QR code                     | QR            |
+|                                       | Player        |
 
+# Camera
+| Responsibilities                      | Collaborators |
+| --------------------------------------| ------------- |
+| Records the object of the QR code     | QR            |
+|                                       | Player        |
 
 # Profile
 ## PlayerProfileViewActivity
