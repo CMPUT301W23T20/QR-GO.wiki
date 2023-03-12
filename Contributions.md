@@ -21,6 +21,7 @@
 * Create Leaderboard class
 * Implemented search user function for leaderboard
 * Test cases for leaderboard
+* Documented sprint assignments
 * Update UI Mockups and Storyboard
 ### Rex Zheng
 * 
