@@ -18,7 +18,11 @@
 ### Chris Xu
 * 
 ### Momo Al-Bachachi
-* 
+* Create Leaderboard class
+* Implemented search user function for leaderboard
+* Test cases for leaderboard
+* Update UI Mockups and Storyboard
+* Update CRC
 ### Rex Zheng
 * 
 ### Ethan Trac
