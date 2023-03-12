@@ -138,6 +138,10 @@
 * Rex will work on UML.
 * Momo will work on UI updates.
 
+## Sprint US & Task Assignment
+* Before Monday 13th, all assigned user stories from previous sprint will be completed. 
+* Meeting will be held on 14th/15th to assign stories for next sprint.
+
 
 
 
