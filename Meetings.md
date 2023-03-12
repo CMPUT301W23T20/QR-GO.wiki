@@ -65,6 +65,14 @@
 
 * Everyone should make branches in format of (what they're working)-name (i.e. Leaderboard-Momo)
 
+## Sprint US & Task Assignment
+* Ethan - 01.01.01, 01.02.01, 01.03.01, 01.04.01, 04.02.01
+* Mohamed - 01.04.01, 01.05.01
+* Momo - 05.01.01, 05.01.02
+* Rex - 07.01.01, 07.02.01, Creating a workable app that would hold all our activities/fragments
+* Vanessa - 06.01.01
+* Chris - 04.01.01, Configuring and creating the database
+
 # Meeting 5 - Mar. 2, 2023
 
 ## Attendance
@@ -83,6 +91,15 @@
 * We need to have a somewhat working demo by Thursday Mar. 9th.
 * We will have a meeting after Sunday on Monday/Tuesday to try and combine our work together and have some sort of working demo before Thursday to present to Ty.
 * After the demo and codebase is mostly done, we will work on UML, testing, and UI mockup/storyboard updates.
+
+## Sprint US & Task Assignment
+* Ethan - 02.02.01, 02.04.01, 02.05.01, 02.06.01
+* Mohamed - 02.02.01, 02.04.01, 02.05.01, 02.06.01
+* Momo - 07.01.01, 07.02.01
+* Rex - 07.01.01, 07.02.01, UI fragment/activity adjustments
+* Vanessa - 02.01.01, 08.02.01
+* Chris - 04.02.01, Configuring and creating the database
+
 
 # Meeting 6 - Mar. 6, 2023
 
@@ -116,10 +133,10 @@
 
 ## Takeaways
 * Need to change some parts of the project to activities so as to not overload fragments.
-* Everyone will write tests, Javadocs, and CRC cards for their parts of the project.
-* Need to get around 11 user stories done for halfway checkpoint.
-* Ethan and Mohamed will work on UML.
-* Momo will work on UI updates and adding Sprint documentation to meeting minutes.
+* Everyone will write tests and Javadocs for their parts of the project.
+* Need to get around 11-13 user stories done for halfway checkpoint.
+* Rex will work on UML.
+* Momo will work on UI updates.
 
 
 
