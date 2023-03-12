@@ -17,7 +17,6 @@ Welcome to QR-GO!
 * [Contributions](https://github.com/CMPUT301W23T20/QR-GO/wiki/Contributions)
 ## Part 3
 * [UML](https://github.com/CMPUT301W23T20/QR-GO/wiki/UML-Diagram)
-* [CRC Cards](https://github.com/CMPUT301W23T20/QR-GO/wiki/Object-Oriented-Analysis)
 * [JavaDoc]
 * [Entity Classes](https://github.com/CMPUT301W23T20/QR-GO/tree/main/app/src/main/java/com/example/qr_go)
 * [Test Cases](https://github.com/CMPUT301W23T20/QR-GO/tree/main/app/src/test/java/com/example/qr_go)
