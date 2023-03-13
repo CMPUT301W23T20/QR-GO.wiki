@@ -1,11 +1,15 @@
 Mockups
-![Project 2 UI (4)](https://user-images.githubusercontent.com/85097704/224582639-92323384-42b4-4e00-ae59-63e18e17382b.png)
+![Project 2 UI (7)](https://user-images.githubusercontent.com/85097704/224587674-4612959a-5328-42b9-886c-3bfdf0abcbf5.png)
+
+
+
 
 
 
 
 Storyboard
-![Project 2 UI (5)](https://user-images.githubusercontent.com/85097704/224582652-7ebbd80d-5096-4316-93c5-92267e1ea863.png)
+
+![Project 2 UI (6)](https://user-images.githubusercontent.com/85097704/224587651-30954557-35f6-43dc-a11d-fb1053c5654a.png)
 
 
 
