@@ -69,3 +69,12 @@
 | ------------------------------                       | ------------- |
 | Displays total number of QRs scanned by player       | QR            |
 | Displays list of all QR codes scanned by player      | Player        |
+
+## GreetingScreenActivity
+| Responsibilities                                     | Collaborators |
+| ------------------------------                       | ------------- |
+| Displays a sign up screen                            | Player        |
+| Allows user to enter a username                      |               |
+| Allows user to enter a email                         |               |
+| Shows message if user input is invalid               |               |
+| Sends user input to player class                     |               |
