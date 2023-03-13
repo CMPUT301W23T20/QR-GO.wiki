@@ -14,7 +14,10 @@
 
 # Part 3
 ### Vanessa Huang
-* 
+* Create Scanner, Camera, Location, and Map class
+* Added user permissions for camera access and geolocation access
+* Implemented search for the scanner, camera, and getting ge0location
+* Contributed to updating UML
 ### Chris Xu
 * 
 ### Momo Al-Bachachi
