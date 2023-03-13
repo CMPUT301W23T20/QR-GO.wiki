@@ -77,4 +77,4 @@
 | Allows user to enter a username                      |               |
 | Allows user to enter a email                         |               |
 | Shows message if user input is invalid               |               |
-| Sends user input to player class                     |               |
+| Sends user input to Player class                     |               |
