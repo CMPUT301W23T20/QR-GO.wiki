@@ -22,5 +22,5 @@ Welcome to QR-GO!
 * [Entity Classes](https://github.com/CMPUT301W23T20/QR-GO/tree/main/app/src/main/java/com/example/qr_go)
 * [Test Cases](https://github.com/CMPUT301W23T20/QR-GO/tree/main/app/src/androidTest/java/com/example/qr_go)
 * [Product Backlog](https://github.com/orgs/CMPUT301W23T20/projects/1)
-* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T20/QR-GO/wiki/User-Interface-Mockups-and-Storyboard)
+* [Updated User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T20/QR-GO/wiki/User-Interface-Mockups-and-Storyboard)
 * [Contributions](https://github.com/CMPUT301W23T20/QR-GO/wiki/Contributions)
