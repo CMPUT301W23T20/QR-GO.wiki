@@ -21,7 +21,7 @@
 ### Chris Xu
 * 
 ### Momo Al-Bachachi
-* Create dLeaderboard class
+* Created Leaderboard class
 * Implemented search user function for leaderboard
 * Wrote test cases for leaderboard
 * Documented sprint assignments
