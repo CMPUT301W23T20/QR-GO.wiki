@@ -24,7 +24,9 @@
 * Documented sprint assignments
 * Update UI Mockups and Storyboard
 ### Rex Zheng
-* 
+* Create primary screen UI
+* Connect others' designs to the primary screen
+* Contribute to updating UML
 ### Ethan Trac
 * Connect Scanner, Player Profile to Firebase
 * Create DatabaseHelper
