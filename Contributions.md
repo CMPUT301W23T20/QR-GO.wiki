@@ -31,7 +31,6 @@
 * Create Actor classes (Player, Owner)
 * Profile UI
 * Test cases for Player and Profile UI
-* Update UML
-* Update CRC
+* Contribute to updating UML
 ### Mohamed Younis
 * 
