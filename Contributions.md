@@ -21,11 +21,11 @@
 ### Chris Xu
 * 
 ### Momo Al-Bachachi
-* Create Leaderboard class
+* Create dLeaderboard class
 * Implemented search user function for leaderboard
-* Test cases for leaderboard
+* Wrote test cases for leaderboard
 * Documented sprint assignments
-* Update UI Mockups and Storyboard
+* Updated UI Mockups and Storyboard
 ### Rex Zheng
 * Create primary screen UI
 * Connect others' designs to the primary screen
