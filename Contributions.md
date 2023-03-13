@@ -20,7 +20,10 @@
 * Wrote test cases for the scanner, camera, getting geolocation, and map
 * Contributed to updating UML
 ### Chris Xu
-* 
+* Created and connected Firestore to the project
+* Created GreetingScreenActivity class
+* Wrote test cases for GreetingScreenActivity
+* Contribute to updating UML
 ### Momo Al-Bachachi
 * Created Leaderboard class
 * Implemented search user function for leaderboard
