@@ -26,7 +26,8 @@
 ### Rex Zheng
 * 
 ### Ethan Trac
-* Connect Firestore database to app
+* Connect Scanner, Player Profile to Firebase
+* Create DatabaseHelper
 * Create Actor classes (Player, Owner)
 * Profile UI
 * Test cases for Player and Profile UI
