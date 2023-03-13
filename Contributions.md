@@ -42,4 +42,5 @@
 * Test cases for Player and Profile UI
 * Contribute to updating UML
 ### Mohamed Younis
-* 
+* Qr class
+* Test cases for Qr class
