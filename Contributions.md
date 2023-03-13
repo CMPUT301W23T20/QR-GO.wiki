@@ -42,7 +42,7 @@
 * Test cases for Player and Profile UI
 * Contribute to updating UML
 ### Mohamed Younis
-* Qr class
+####Qr class
 - scoring system 
 - naming system 
 - avatar system 
