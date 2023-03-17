@@ -142,6 +142,23 @@
 * Before Monday 13th, all assigned user stories from previous sprint will be completed. 
 * Meeting will be held on 14th/15th to assign stories for next sprint.
 
+# Meeting 8 - Mar. 16, 2023
+
+## Attendance
+- [x] Momo
+- [x] Ethan
+- [x] Vanessa
+- [ ] Mohamed
+- [x] Rex
+- [x] Chris
+
+## Takeaways
+* Momo and Ethan will work on fixing search function in leaderboard.
+* Vanessa will keep working on map.
+* Mohamed will figure out a way to create more unique usernames.
+* Presentation notes: 5 minutes in lab, don't spend time on sign-up, must have test data loaded before presentation.
+
+
 
 
 
