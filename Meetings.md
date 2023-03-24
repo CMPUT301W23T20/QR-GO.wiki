@@ -175,6 +175,7 @@
 * Add something to scan screen (maybe a design).
 * Presentation: 5 minutes, will be live demo on Android phone on April 6.
 * If time allows, have an extra unique feature not mentioned in the project spec.
+* Meetings will be online from now on.
 
 
 
