@@ -158,6 +158,24 @@
 * Mohamed will figure out a way to create more unique usernames.
 * Presentation notes: 5 minutes in lab, don't spend time on sign-up, must have test data loaded before presentation.
 
+# Meeting 9 - Mar. 23, 2023
+
+## Attendance
+- [x] Momo
+- [ ] Ethan
+- [ ] Vanessa
+- [x] Mohamed
+- [ ] Rex
+- [x] Chris
+
+## Takeaways
+* Make sure pull requests have assignees and at least 2 reviewers.
+* Make sure UI looks cohesive and has consistent back buttons.
+* Filter leaderboard to account for two different ranking options.
+* Add something to scan screen (maybe a design).
+* Presentation: 5 minutes, will be live demo on Android phone on April 6.
+* If time allows, have an extra unique feature not mentioned in the project spec.
+
 
 
 
