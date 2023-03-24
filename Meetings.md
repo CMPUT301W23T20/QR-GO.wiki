@@ -197,7 +197,7 @@
 
 ## Sprint US & Task Assignment
 * Ethan - 01.07.01, 02.02.01
-* Vanessa - 05.02.01
+* Vanessa - 06.01.01, 05.02.01
 * Momo - 07.02.01
 * Mohamed - 02.03.01, 02.04.01
 * Chris - 09.01.01
