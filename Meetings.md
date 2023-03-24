@@ -177,6 +177,32 @@
 * If time allows, have an extra unique feature not mentioned in the project spec.
 * Meetings will be online from now on.
 
+# Meeting 9 - Mar. 24, 2023
+
+## Attendance
+- [x] Momo
+- [x] Ethan
+- [ ] Vanessa
+- [x] Mohamed
+- [x] Rex
+- [x] Chris
+
+## Takeaways
+* Momo will work on leaderboard scoring, clicking profiles.
+* Ethan will work on QR comments.
+* Mohamed will work on QR views.
+* Rex will work on setting up a basic UI.
+* Chris will work on image processing.
+* Vanessa will work on adding QR codes to map.
+
+## Sprint US & Task Assignment
+* Ethan - 01.07.01, 02.02.01
+* Vanessa - 05.02.01
+* Momo - 07.02.01
+* Mohamed - 02.03.01, 02.04.01
+* Chris - 09.01.01
+* Rex - UI Design
+
 
 
 
