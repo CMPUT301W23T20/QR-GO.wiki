@@ -194,6 +194,7 @@
 * Rex will work on setting up a basic UI.
 * Chris will work on image processing.
 * Vanessa will work on adding QR codes to map.
+* Everyone will update UML accordingly.
 
 ## Sprint US & Task Assignment
 * Ethan - 01.07.01, 02.02.01
