@@ -47,3 +47,16 @@
 * naming system 
 * avatar system
 * Test cases for Qr class
+
+# Part 4
+### Vanessa Huang
+
+### Chris Xu
+
+### Momo Al-Bachachi
+
+### Rex Zheng
+
+### Ethan Trac
+
+### Mohamed Younis
