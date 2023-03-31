@@ -177,7 +177,7 @@
 * If time allows, have an extra unique feature not mentioned in the project spec.
 * Meetings will be online from now on.
 
-# Meeting 9 - Mar. 24, 2023
+# Meeting 10 - Mar. 24, 2023
 
 ## Attendance
 - [x] Momo
@@ -204,7 +204,7 @@
 * Chris - 09.01.01
 * Rex - UI Design
 
-# Meeting 10 - Mar. 30, 2023
+# Meeting 11 - Mar. 30, 2023
 
 ## Attendance
 - [x] Momo
