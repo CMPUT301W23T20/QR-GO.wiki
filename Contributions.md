@@ -58,5 +58,12 @@
 ### Rex Zheng
 
 ### Ethan Trac
+* When user clicks on leaderboard it shows a profile
+* Commenting system on QR codes
+* QR Player list function
+* Compose and implement background music
+* Store QR photo URI in database
+* When you click on a marker on the map, it will show a QR
+* Prevent players from scanning the same QR
 
 ### Mohamed Younis
