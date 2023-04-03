@@ -229,6 +229,16 @@
 * Chris - 09.01.01
 * Rex - UI Design
 
+# Meeting 11 - Mar. 30, 2023
+
+## Attendance
+- [x] Momo
+- [x] Ethan
+- [x] Vanessa
+- [x] Mohamed
+- [x] Rex
+- [x] Chris
+
 
 
 
