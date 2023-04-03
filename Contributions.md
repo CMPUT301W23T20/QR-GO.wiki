@@ -72,3 +72,7 @@
 * Prevent players from scanning the same QR
 
 ### Mohamed Younis
+* Revised naming system to include 15^6 possible combinations
+* Revised avatar system to include 11^5 possible combinations
+* Implemented avatar into the view system of QR
+* Revised pop-up after scanning a qr code to properly display the avatar of a QR code
