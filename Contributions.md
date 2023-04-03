@@ -52,6 +52,10 @@
 ### Vanessa Huang
 
 ### Chris Xu
+* Converted photo to URI
+* Connected photo to firebase storage
+* Compressed photo 
+* Displayed photo on QR
 
 ### Momo Al-Bachachi
 * Added unique scoring and sorting to leaderboard.
