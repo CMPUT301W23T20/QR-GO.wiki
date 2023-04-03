@@ -54,6 +54,11 @@
 ### Chris Xu
 
 ### Momo Al-Bachachi
+* Added unique scoring and sorting to leaderboard.
+* Wrote tests for leaderboard.
+* Designed and implemented UI for leaderboard, scanning page, player and QR views.
+* Updated UI mockups and storyboard.
+
 
 ### Rex Zheng
 
