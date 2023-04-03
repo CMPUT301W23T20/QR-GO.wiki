@@ -197,6 +197,7 @@
 * Everyone will update UML accordingly.
 
 ## Sprint US & Task Assignment
+### The following user stories were assigned for this sprint.
 * Ethan - 01.07.01, 02.02.01
 * Vanessa - 06.01.01, 05.02.01
 * Momo - 07.02.01
@@ -222,6 +223,12 @@
 * Ethan will work on the player list.
 
 ## Sprint US & Task Assignment
+### The following user stories were completed in the last sprint.
+* Ethan - 02.02.01
+* Vanessa - 05.02.01
+* Momo - 07.02.01
+
+### The following user stories were assigned for this sprint.
 * Ethan - 01.07.01
 * Vanessa - 05.02.01
 * Momo - UI Design
