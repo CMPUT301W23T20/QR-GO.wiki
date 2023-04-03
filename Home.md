@@ -27,7 +27,7 @@ Welcome to QR-GO!
 ## Part 4
 * [Demo Video]
 * [UML](https://github.com/CMPUT301W23T20/QR-GO/wiki/UML-Diagram)
-* [JavaDoc] (https://htmlpreview.github.io/?https://github.com/CMPUT301W23T20/QR-GO/blob/main/app/JavaDocs/index.html)
+* [JavaDoc](https://htmlpreview.github.io/?https://github.com/CMPUT301W23T20/QR-GO/blob/main/app/JavaDocs/index.html)
 * [Sprint Planning](https://github.com/CMPUT301W23T20/QR-GO/wiki/Meetings)
 * [Test Cases](https://github.com/CMPUT301W23T20/QR-GO/tree/main/app/src)
 * [Product Backlog](https://github.com/orgs/CMPUT301W23T20/projects/1)
