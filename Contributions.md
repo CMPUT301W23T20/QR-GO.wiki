@@ -65,10 +65,11 @@
 
 
 ### Rex Zheng
-* Designed loading screen
+* Designed loading screen, changed app icon
 * Add Coupon feature
-* Add Manu to the action bar
-* Implement methods to change part of the theme 
+* Add menu to the action bar
+* Implement methods to change part of the theme and background
+* Designed some themes
 
 ### Ethan Trac
 * When user clicks on leaderboard, it shows a profile
