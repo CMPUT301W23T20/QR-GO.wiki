@@ -61,6 +61,10 @@
 
 
 ### Rex Zheng
+* Designed loading screen
+* Add Coupon feature
+* Add Manu to the action bar
+* Implement methods to change part of the theme 
 
 ### Ethan Trac
 * When user clicks on leaderboard, it shows a profile
