@@ -243,7 +243,7 @@
 * Meet up on Tuesday to practice demo presentation.
 
 ## Sprint US & Task Assignment
-# The following user stories were completed in this last sprint
+### The following user stories were completed in this last sprint
 * Ethan - 01.07.01
 * Vanessa - 05.02.01
 * Momo - UI Design
@@ -251,7 +251,7 @@
 * Chris - 09.01.01
 * Rex - UI Design
 
-# The following user stories were assigned and completed in this last sprint
+### The following user stories were assigned and completed in this last sprint
 * Ethan - 10.01.01, 10.01.02
 * Rex - 11.01.01
 
