@@ -50,6 +50,10 @@
 
 # Part 4
 ### Vanessa Huang
+* Connected map to firebase storage
+* Stored geolocations of QR codes to firebase 
+* Displayed markers on map that shows scanned QR codes 
+* Implemented pop-up after scanning QR code
 
 ### Chris Xu
 * Converted photo to URI
